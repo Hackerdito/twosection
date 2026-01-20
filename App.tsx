@@ -57,23 +57,6 @@ const App: React.FC = () => {
             </div>
           </div>
         </section>
-
-        {/* Minimal Footer */}
-        <footer className="max-w-screen-xl mx-auto mt-32 pt-12 border-t border-gray-200 pb-16">
-          <div className="flex flex-col md:flex-row justify-between items-start md:items-center text-[12px] text-[#86868b] space-y-4 md:space-y-0">
-            <div className="max-w-md">
-              Copyright © 2024 Uk Education Group. Todos los derechos reservados.
-              Reconocimiento de Validez Oficial de Estudios (RVOE) aplicable.
-            </div>
-            <div className="flex space-x-8">
-              <a href="#" className="hover:text-[#1d1d1f] transition-colors">Privacidad</a>
-              <a href="#" className="hover:text-[#1d1d1f] transition-colors">Aviso Legal</a>
-              <a href="#" className="hover:text-[#1d1d1f] transition-colors">Contacto</a>
-              <span className="text-gray-300">|</span>
-              <a href="#" className="hover:text-[#1d1d1f] transition-colors font-medium">México</a>
-            </div>
-          </div>
-        </footer>
       </main>
     </div>
   );
